@@ -1,0 +1,6 @@
+{
+  "name": "PPTQ Nurul Ummah",
+  "description": "Website resmi Pondok Pesantren Tahfidzul Qur'an Nurul Ummah — lembaga pendidikan Islam yang berkomitmen membina generasi penghafal Al-Qur'an, berilmu, dan berakhlak mulia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
